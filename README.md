@@ -4,11 +4,23 @@ Logistics platform for air cargo forwarding, built and run end to end by Jorge S
 
 ## Features
 
+### Home
+
+Tiles open each module from one dashboard.
+
+![Home dashboard](docs/screenshots/07-home-tiles.png)
+
+*Home dashboard*
+
 ### Local Pickups
 
 - Track a pickup from request through delivery.
 - Assign an in-house driver from a dropdown.
 - Send WhatsApp notifications to drivers and customers.
+
+![Local Pickups](docs/screenshots/08-local-pickups.png)
+
+*Local Pickups*
 
 ### Reimbursements
 
@@ -16,12 +28,24 @@ Logistics platform for air cargo forwarding, built and run end to end by Jorge S
 - Per-item agent profit rules.
 - Each reimbursement is tracked through to invoicing.
 
+![Reimbursements](docs/screenshots/09-reimbursements.png)
+
+*Reimbursements*
+
 ### Invoicing
 
 - **Master Invoices** bundle tasks. Each task can produce a Total Invoice PDF.
 - **Dangerous-goods (DG) invoices** apply UN charges.
 - For specific destinations, a customs-release document package PDF is generated and emailed automatically.
 - **Regenerate PDFs** is limited to admins. It rebuilds documents with the current layout, accepts the rebuild only when the recomputed total matches, and logs who ran it.
+
+![All invoices](docs/screenshots/10-invoices-all.png)
+
+*All invoices*
+
+![Master invoices](docs/screenshots/11-invoices-master.png)
+
+*Master invoices*
 
 ### AI document reader
 
@@ -32,11 +56,17 @@ Reads uploaded customs and airline documents: CR import fees, air waybills, DG d
 - Values the user typed stay as entered.
 - Skips a model call when it would not change the result.
 
+![AI document reader](docs/screenshots/12-ai-scanner.png)
+
+*AI document reader*
+
 ### Reports
 
 - Profitability reports.
 - A Report Builder for custom views.
 - Exports.
+
+No Reports screenshot in this set.
 
 ### Air cargo
 
@@ -114,7 +144,7 @@ The React app runs on Azure Static Web Apps and calls a FastAPI backend on Railw
 
 ## Screenshots
 
-All screenshots use demo/test data. These show the air cargo flow. Screenshots for the other modules are coming.
+All screenshots use demo/test data. Air cargo is shown below; the other modules are shown in their sections above.
 
 ![Pre Alert grid](docs/screenshots/01-prealert-grid-documents-column.png)
 
